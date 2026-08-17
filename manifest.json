@@ -1,0 +1,9 @@
+{
+  "id": "anuppuccin-graph-sync",
+  "name": "AnuPpuccin Graph Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.13.0",
+  "description": "Sync AnuPpuccin Rainbow Folder colors to Obsidian Graph View color groups.",
+  "author": "Bruno Giuliani Gomes",
+  "isDesktopOnly": false
+}
